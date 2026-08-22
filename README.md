@@ -1,33 +1,44 @@
-# 🧮 Calculator App
+# 🧮 Neumorphic Calculator App
 
-A modern, fast, and clean Calculator Application built with **Flutter**. This app provides a smooth user experience for everyday arithmetic calculations with a responsive design.
+A modern, fast, and beautiful Calculator Application built with **Flutter**. This app features a clean Neumorphic & Glassmorphism design with seamless theme switching capabilities.
 
----
+## 📸 Screenshots
+
+<p align="center">
+  <img src="screenshots/light_mode.png" width="350" title="Light Mode">
+  <img src="screenshots/dark_mode.png" width="350" title="Dark Mode">
+</p>
 
 ## ✨ Features
 
-* **Basic Arithmetic Operations:** Perform addition, subtraction, multiplication, and division effortlessly.
-* **Responsive UI:** Clean, intuitive, and modern user interface that looks great on all screen sizes.
-* **Instant Calculation:** Real-time result processing for quick everyday operations.
-* **Error Handling:** Built-in safeguards to prevent invalid mathematical operations (e.g., division by zero).
-* **Smooth Performance:** Optimized for fast rendering and fluid animations across devices.
-
----
+*   **Modern UI:** Clean Neumorphic and Glassmorphism design for a premium user experience.
+*   **Theme Switching:** Smooth transition between Light and Dark modes with a custom toggle.
+*   **Real-time Calculation:** Powered by `Provider` for reactive state management.
+*   **Smart Input:** Prevents consecutive operators and handles decimal points intelligently.
+*   **Responsive Layout:** Beautifully crafted button grid that adapts to different screen sizes.
+*   **Error Handling:** Robust logic to handle division by zero and invalid expressions.
 
 ## 🚀 Technologies Used
 
-* **Flutter & Dart**
-* **Material Design 3**
-
----
+*   **Flutter & Dart**
+*   **Provider:** For state management.
+*   **DayNightSwitch:** For an interactive theme toggle experience.
+*   **Google Fonts:** For modern typography.
+*   **Neumorphic Design Principles:** Using custom BoxShadows for a 3D effect.
 
 ## 🛠️ Installation
 
-1. Clone the repository:
-   git clone https://github.com/arifhossain07/flutter-calculator-app.git
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/arifhossain07/calculator-app.git
+   ```
 
-2. Install dependencies:
+2. **Install dependencies:**
+   ```bash
    flutter pub get
+   ```
 
-3. Run the app:
+3. **Run the app:**
+   ```bash
    flutter run
+   ```

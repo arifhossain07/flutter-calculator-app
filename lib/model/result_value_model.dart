@@ -5,8 +5,8 @@ class ResultValueProvider extends ChangeNotifier {
   String _detailView;
 
   ResultValueProvider({required String resultValue, required String detailView})
-      : _detailView = detailView,
-        _resultValue = resultValue;
+    : _detailView = detailView,
+      _resultValue = resultValue;
 
   String get resultValue => _resultValue;
 

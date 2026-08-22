@@ -1,7 +1,7 @@
 class Calculate {
   String calculate({required String value}) {
     try {
-      int operatorIndex = value.indexOf(RegExp(r'[\+\-\X/%]'));
+      int operatorIndex = value.indexOf(RegExp(r'[\+\-\X/%*]'));
       if (operatorIndex == -1) {
         return value;
       }
@@ -25,6 +25,7 @@ class Calculate {
           result = firstNumber - secondNumber;
           break;
         case 'X':
+        case '*':
           result = firstNumber * secondNumber;
           break;
         case '/':
@@ -39,12 +40,19 @@ class Calculate {
         default:
           return '';
       }
-      
+
       // Remove trailing .0 if it's an integer result
       if (result == result.toInt()) {
         return result.toInt().toString();
       }
-      return result.toString();
+      
+      // Limit to 8 decimal places for long decimals
+      String resultString = result.toString();
+      if (resultString.contains('.') && resultString.split('.')[1].length > 8) {
+        return result.toStringAsFixed(8).replaceAll(RegExp(r'0+$'), '').replaceAll(RegExp(r'\.$'), '');
+      }
+      
+      return resultString;
     } catch (e) {
       return 'Error';
     }

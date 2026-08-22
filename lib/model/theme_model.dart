@@ -1,28 +1,34 @@
 import 'package:calculator/utils/app_colors.dart';
-import 'package:day_night_themed_switch/day_night_themed_switch.dart';
 import 'package:flutter/material.dart';
 
 final lightTheme = ThemeData(
-    scaffoldBackgroundColor: AppColors.white,
-    colorScheme: ColorScheme.light(
-      primary: AppColors.blue,
-      secondary: AppColors.greyWhite,
-      tertiary: AppColors.black,
-    ),
-    brightness: Brightness.light);
+  scaffoldBackgroundColor: AppColors.lightBg,
+  colorScheme: const ColorScheme.light(
+    primary: AppColors.lightBlue,
+    secondary: AppColors.lightBtn,
+    tertiary: AppColors.lightText,
+    onSecondary: Colors.black54,
+  ),
+  brightness: Brightness.light,
+  useMaterial3: true,
+);
 
 final darkTheme = ThemeData(
-    scaffoldBackgroundColor: AppColors.black,
-    colorScheme: ColorScheme.dark(
-      secondary: AppColors.black,
-      primary: AppColors.yellow,
-      tertiary: AppColors.white,
-    ),
-    brightness: Brightness.dark);
+  scaffoldBackgroundColor: AppColors.darkBg,
+  colorScheme: const ColorScheme.dark(
+    primary: AppColors.darkBlue,
+    secondary: AppColors.darkBtn,
+    tertiary: AppColors.darkText,
+    onSecondary: Colors.white54,
+  ),
+  brightness: Brightness.dark,
+  useMaterial3: true,
+);
 
 class ThemeProvider extends ChangeNotifier {
   ThemeData _currentTheme = lightTheme;
   ThemeData get currentTheme => _currentTheme;
+  
   void toggleTheme() {
     _currentTheme = _currentTheme == lightTheme ? darkTheme : lightTheme;
     notifyListeners();
